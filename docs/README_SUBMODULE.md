@@ -7,7 +7,7 @@ git submodule help
 ## 添加子模块
 
 ```shell
-git submodule add -b tag_v0.1.2 git@gitlab.uufff.cn:ikaiguang/go-srv-kit.git pkg/go-srv-kit
+git submodule add -b tag_v0.1.2 git@git.example.com:org/repo.git pkg/example-module
 ```
 
 ## 删除子模块
